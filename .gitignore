@@ -1,0 +1,21 @@
+# Local builds and tools
+node_modules/
+main.js
+*.map
+*.tsbuildinfo
+dist/
+coverage/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Never publish a vault, personal preferences or secrets
+.obsidian/
+.trash/
+data.json
+.env
+.env.*
+*.pem
+*.key

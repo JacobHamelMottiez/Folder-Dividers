@@ -1,0 +1,10 @@
+{
+  "id": "folder-dividers",
+  "name": "Folder Dividers",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.2",
+  "description": "Add draggable horizontal dividers above folders and files in File Explorer, with optional labels and support for Folder Groups.",
+  "author": "Jacob Hamel-Mottiez",
+  "isDesktopOnly": false,
+  "authorUrl": "https://github.com/JacobHamelMottiez"
+}

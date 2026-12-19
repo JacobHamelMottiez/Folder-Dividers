@@ -1,0 +1,23 @@
+{
+  "name": "folder-dividers",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "eslint .",
+    "build": "tsc --noEmit && esbuild src/main.ts --bundle --platform=browser --format=cjs --target=es2020 --external:obsidian --outfile=main.js",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "version": "node version-bump.mjs",
+    "check-release": "node scripts/check-release.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.5",
+    "eslint": "9.39.4",
+    "eslint-plugin-obsidianmd": "0.6.0",
+    "globals": "17.6.0",
+    "obsidian": "1.10.3",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.76.0"
+  }
+}

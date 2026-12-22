@@ -2,6 +2,10 @@
 
 Add a line above any file or folder in Obsidian’s built-in file explorer. Give it a label such as **Fieldwork**, drag it to a new spot, or leave it blank. Your files stay in their original folders and keep their sort order.
 
+> **AI disclosure**
+>
+> I used AI to generate this plugin’s code. The plugin runs locally in Obsidian and never sends your notes to an AI service.
+
 ![Adding a divider above Journal, labeling it Fieldwork, and dragging it above Routes.](./assets/folder-dividers.gif)
 
 [Download the walkthrough (MP4, 16 seconds)](https://github.com/JacobHamelMottiez/Folder-Dividers/raw/refs/heads/main/assets/folder-dividers.mp4)

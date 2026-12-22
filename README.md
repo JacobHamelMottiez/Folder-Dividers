@@ -1,17 +1,10 @@
 # Folder Dividers
 
-Add a line above any file or folder in Obsidian’s built-in file explorer. Give it a label such as **This week**, drag it to a new spot, or leave it blank. Your files stay in their original folders and keep their sort order.
+Add a line above any file or folder in Obsidian’s built-in file explorer. Give it a label such as **Fieldwork**, drag it to a new spot, or leave it blank. Your files stay in their original folders and keep their sort order.
 
-```text
-Inbox
-──── This week ────
-Projects
-Reading
-───────────────────
-Templates
-```
+![Adding a divider above Journal, labeling it Fieldwork, and dragging it above Routes.](./assets/folder-dividers.gif)
 
-In this example, the first divider belongs to **Projects**. If the sort order changes, the divider stays above **Projects**.
+[Download the walkthrough (MP4, 16 seconds)](https://github.com/JacobHamelMottiez/Folder-Dividers/raw/refs/heads/main/assets/folder-dividers.mp4)
 
 ## Install from GitHub
 
@@ -35,6 +28,12 @@ For a manual update, replace the same three files and keep `data.json` to preser
 | Manage hidden lines | Open **Settings → Folder Dividers** to edit, move or remove saved dividers. |
 
 Each position holds one divider. The picker lists folders and visible group positions. For individual files, use the file explorer context menu or drag a line onto a file.
+
+### How dividers follow folders
+
+In this sample vault, **Fieldwork** stays above **02 Routes** even if you change the sort order. Click a line to add or edit its label, move it, or remove it.
+
+![The file explorer with Fieldwork and Reference dividers and the menu for an unlabeled line.](./assets/divider-menu.png)
 
 ### With Folder Groups
 
@@ -71,6 +70,10 @@ The linter checks the TypeScript and manifest against Obsidian’s recommended r
 2. Rename the note and its parent folder. Restart Obsidian and confirm the label still appears above the note.
 3. Disable the plugin and check that the toolbar button and lines disappear. Re-enable it, remove the line and verify that the note remains.
 4. If you use Folder Groups, add a folder to two groups. Add a divider above just one shortcut and check that the other group and the original folder are unchanged.
+
+## Acknowledgment
+
+Thanks to Andrew McGivery for [Ribbon Divider](https://github.com/andrewmcgivery/obsidian-ribbon-divider). Its draggable separators for Obsidian’s ribbon inspired the dividers in the file explorer.
 
 ## License
 

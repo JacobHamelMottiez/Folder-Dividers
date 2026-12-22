@@ -35,10 +35,6 @@ In this sample vault, **Fieldwork** stays above **02 Routes** even if you change
 
 ![The file explorer with Fieldwork and Reference dividers and the menu for an unlabeled line.](./assets/divider-menu.png)
 
-### With Folder Groups
-
-If you use [Folder Groups](https://github.com/JacobHamelMottiez/Virtual-Folder-Groups), open the file explorer and expand a group. The picker can place dividers above group headings or visible folder shortcuts. A folder’s original entry and its shortcuts in different groups each have independent dividers. File rows inside groups do not support dividers.
-
 ### What to expect
 
 - A divider appears when its target row is shown. Expand the parent folder or group to reveal it.

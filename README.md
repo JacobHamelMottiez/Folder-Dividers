@@ -46,6 +46,14 @@ In this sample vault, **Fieldwork** stays above **02 Routes** even if you change
 
 Folder Dividers works offline. It reads file and folder paths, listens for renames and deletions, and saves divider IDs, paths, group IDs and labels in its own `data.json` in the vault’s configuration folder. It does not read note contents, edit notes or send data over the network. If you sync plugin settings, your sync provider may copy this file.
 
+## Support development
+
+If Folder Dividers makes your vault easier to navigate, you can [buy me a coffee][coffee] to support my work. Thank you!
+
+[<img src="./assets/black-button.png" alt="Buy Me a Coffee" width="180">][coffee]
+
+[coffee]: https://buymeacoffee.com/jacobhamelmottiez
+
 ## Development
 
 Use Node.js 24 and npm. From the repository root, run these commands in order.
